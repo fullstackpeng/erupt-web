@@ -12,7 +12,7 @@ window.eruptSiteConfig = {
     logoPath: null,
     logoFoldPath: null,
     loginLogoPath: null,
-    logoText: "Erupt",
+    logoText: "万物皆码",
     registerPage: null,
     amapKey: '6ed167be6d22b8f8fa8e0402724df150',
     amapSecurityJsCode: "ee3e78fcb019e6078fcfc5b53b0a63ec",

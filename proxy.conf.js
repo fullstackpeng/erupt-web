@@ -10,7 +10,7 @@ module.exports = {
      * The following means that all requests are directed to the backend `https://localhost:9000/`
      */
     '/': {
-        target: 'http://localhost:9999',
+        target: 'http://localhost:8080',
         secure: false, // SSL certificates
         changeOrigin: true,
         // target: 'https://www.erupt.xyz/demo',
@@ -18,7 +18,7 @@ module.exports = {
         // changeOrigin: true
     },
     "/erupt": {
-        target: 'http://localhost:9999',
+        target: 'http://localhost:8080',
         secure: false,
         changeOrigin: true,
         ws: true,
